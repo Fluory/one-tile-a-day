@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 62** · 29 tiles of land · 3 houses · 6 inhabitants · 3 animals · founded 28 Sep 2026
+**Day 63** · 29 tiles of land · 3 houses · 6 inhabitants · 3 animals · founded 28 Sep 2026
 
 ## November 2026
 
+- **Day 63** · 30 Nov · ⛵ **A boat for the harbour** — Dagny launches the boat she has built since coming ashore, from driftwood and mill timber, and it rocks for its first night at the harbour's southern mouth.
 - **Day 62** · 29 Nov · 🏝️ **Sand south-east of the library** — A new strip of sand rises south-east of the library, and Maren reads the day's first page aloud there while the tide goes out.
 - **Day 61** · 28 Nov · 📚 **A library beside the lighthouse steps** — Dagny builds a small library on the new grass beside the lighthouse steps, and Maren fills its first shelf with the island's stories, written down at last.
 - **Day 60** · 27 Nov · 🌿 **Grass below the old field** — Now that yesterday's sand shields it from the sea, grass spreads south from Ilka's first field to the lighthouse steps, soft and green despite the cold.
