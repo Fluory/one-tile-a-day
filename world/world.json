@@ -39,7 +39,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.^,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -167,6 +167,7 @@
     {"day":60,"date":"2026-11-27","action":"meadow","x":31,"y":34,"title":"Grass below the old field","lore":"Now that yesterday's sand shields it from the sea, grass spreads south from Ilka's first field to the lighthouse steps, soft and green despite the cold.","source":"claude","terrain":{"from":"sand","to":"grass"}},
     {"day":61,"date":"2026-11-28","action":"library","x":31,"y":34,"title":"A library beside the lighthouse steps","lore":"Dagny builds a small library on the new grass beside the lighthouse steps, and Maren fills its first shelf with the island's stories, written down at last.","source":"claude","element":"e30"},
     {"day":62,"date":"2026-11-29","action":"land","x":32,"y":35,"title":"Sand south-east of the library","lore":"A new strip of sand rises south-east of the library, and Maren reads the day's first page aloud there while the tide goes out.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":63,"date":"2026-11-30","action":"boat","x":33,"y":35,"title":"A boat for the harbour","lore":"Dagny launches the boat she has built since coming ashore, from driftwood and mill timber, and it rocks for its first night at the harbour's southern mouth.","source":"claude","element":"e31"}
+    {"day":63,"date":"2026-11-30","action":"boat","x":33,"y":35,"title":"A boat for the harbour","lore":"Dagny launches the boat she has built since coming ashore, from driftwood and mill timber, and it rocks for its first night at the harbour's southern mouth.","source":"claude","element":"e31"},
+    {"day":64,"date":"2026-12-01","action":"meadow","x":32,"y":34,"title":"Winter grass by the library","lore":"On the first morning of winter a tough, frost-dusted grass closes in on the library's east wall, and Maren leaves the door open to let its green smell in.","source":"claude","terrain":{"from":"sand","to":"grass"}}
   ]
 }
