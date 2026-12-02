@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 64** · 29 tiles of land · 3 houses · 6 inhabitants · 3 animals · founded 28 Sep 2026
+**Day 65** · 29 tiles of land · 3 houses · 6 inhabitants · 3 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 65** · 2 Dec · 🌲 **The first grove** — Seedlings from the nearby trees take root beside the library and thicken into the island's first small grove, where the winter wind goes quiet.
 - **Day 64** · 1 Dec · 🌿 **Winter grass by the library** — On the first morning of winter a tough, frost-dusted grass closes in on the library's east wall, and Maren leaves the door open to let its green smell in.
 
 ## November 2026
