@@ -38,7 +38,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.^,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -171,6 +171,7 @@
     {"day":64,"date":"2026-12-01","action":"meadow","x":32,"y":34,"title":"Winter grass by the library","lore":"On the first morning of winter a tough, frost-dusted grass closes in on the library's east wall, and Maren leaves the door open to let its green smell in.","source":"claude","terrain":{"from":"sand","to":"grass"}},
     {"day":65,"date":"2026-12-02","action":"forest","x":32,"y":34,"title":"The first grove","lore":"Seedlings from the nearby trees take root beside the library and thicken into the island's first small grove, where the winter wind goes quiet.","source":"claude","terrain":{"from":"grass","to":"forest"}},
     {"day":66,"date":"2026-12-03","action":"land","x":30,"y":35,"title":"Sand below the lighthouse steps","lore":"A cold high tide sets down new sand just below Tove's stepping stones, so the path to the lamp now ends on a beach instead of in the sea.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":67,"date":"2026-12-04","action":"land","x":29,"y":35,"title":"The south-west beach widens","lore":"Westward from yesterday's sand the beach below the lighthouse grows by another stride, and the crab from the mill shore comes round to inspect it.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":67,"date":"2026-12-04","action":"land","x":29,"y":35,"title":"The south-west beach widens","lore":"Westward from yesterday's sand the beach below the lighthouse grows by another stride, and the crab from the mill shore comes round to inspect it.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":68,"date":"2026-12-05","action":"rock","x":29,"y":33,"title":"The lighthouse rocks reach west","lore":"Winter waves strip the sand from the dark stone beneath the lighthouse, and the rocks now show a second shoulder on the west side of the tower.","source":"claude","terrain":{"from":"sand","to":"rock"}}
   ]
 }
