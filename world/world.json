@@ -101,7 +101,8 @@
     {"id":"e28","day":57,"type":"tree","x":33,"y":33,"variant":3},
     {"id":"e29","day":58,"type":"path","x":30,"y":34,"variant":0},
     {"id":"e30","day":61,"type":"library","x":31,"y":34,"variant":0},
-    {"id":"e31","day":63,"type":"boat","x":33,"y":35,"variant":1}
+    {"id":"e31","day":63,"type":"boat","x":33,"y":35,"variant":1},
+    {"id":"e32","day":70,"type":"animal","x":29,"y":34,"variant":0,"role":"goat"}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -173,6 +174,7 @@
     {"day":66,"date":"2026-12-03","action":"land","x":30,"y":35,"title":"Sand below the lighthouse steps","lore":"A cold high tide sets down new sand just below Tove's stepping stones, so the path to the lamp now ends on a beach instead of in the sea.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":67,"date":"2026-12-04","action":"land","x":29,"y":35,"title":"The south-west beach widens","lore":"Westward from yesterday's sand the beach below the lighthouse grows by another stride, and the crab from the mill shore comes round to inspect it.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":68,"date":"2026-12-05","action":"rock","x":29,"y":33,"title":"The lighthouse rocks reach west","lore":"Winter waves strip the sand from the dark stone beneath the lighthouse, and the rocks now show a second shoulder on the west side of the tower.","source":"claude","terrain":{"from":"sand","to":"rock"}},
-    {"day":69,"date":"2026-12-06","action":"land","x":35,"y":34,"title":"The harbour sandbar lengthens","lore":"The sandbar east of the harbour grows another stride out to sea, and the swell now breaks well before it reaches the moored boat.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":69,"date":"2026-12-06","action":"land","x":35,"y":34,"title":"The harbour sandbar lengthens","lore":"The sandbar east of the harbour grows another stride out to sea, and the swell now breaks well before it reaches the moored boat.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":70,"date":"2026-12-07","action":"animal","x":29,"y":34,"title":"A goat beneath the lighthouse rocks","lore":"A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.","source":"claude","element":"e32"}
   ]
 }

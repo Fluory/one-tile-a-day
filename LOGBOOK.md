@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 69** · 32 tiles of land · 3 houses · 6 inhabitants · 3 animals · founded 28 Sep 2026
+**Day 70** · 32 tiles of land · 3 houses · 6 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 70** · 7 Dec · 🐑 **A goat beneath the lighthouse rocks** — A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.
 - **Day 69** · 6 Dec · 🏝️ **The harbour sandbar lengthens** — The sandbar east of the harbour grows another stride out to sea, and the swell now breaks well before it reaches the moored boat.
 - **Day 68** · 5 Dec · 🪨 **The lighthouse rocks reach west** — Winter waves strip the sand from the dark stone beneath the lighthouse, and the rocks now show a second shoulder on the west side of the tower.
 - **Day 67** · 4 Dec · 🏝️ **The south-west beach widens** — Westward from yesterday's sand the beach below the lighthouse grows by another stride, and the crab from the mill shore comes round to inspect it.
