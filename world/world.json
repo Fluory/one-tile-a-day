@@ -38,7 +38,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*...~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -175,6 +175,7 @@
     {"day":67,"date":"2026-12-04","action":"land","x":29,"y":35,"title":"The south-west beach widens","lore":"Westward from yesterday's sand the beach below the lighthouse grows by another stride, and the crab from the mill shore comes round to inspect it.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":68,"date":"2026-12-05","action":"rock","x":29,"y":33,"title":"The lighthouse rocks reach west","lore":"Winter waves strip the sand from the dark stone beneath the lighthouse, and the rocks now show a second shoulder on the west side of the tower.","source":"claude","terrain":{"from":"sand","to":"rock"}},
     {"day":69,"date":"2026-12-06","action":"land","x":35,"y":34,"title":"The harbour sandbar lengthens","lore":"The sandbar east of the harbour grows another stride out to sea, and the swell now breaks well before it reaches the moored boat.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":70,"date":"2026-12-07","action":"animal","x":29,"y":34,"title":"A goat beneath the lighthouse rocks","lore":"A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.","source":"claude","element":"e32"}
+    {"day":70,"date":"2026-12-07","action":"animal","x":29,"y":34,"title":"A goat beneath the lighthouse rocks","lore":"A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.","source":"claude","element":"e32"},
+    {"day":71,"date":"2026-12-08","action":"land","x":35,"y":33,"title":"Sand below the jetty boat","lore":"Sand fills the gap between the harbour sandbar and the old jetty, so at low water Rune can walk dry-footed right up to the jetty boat's bow.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
