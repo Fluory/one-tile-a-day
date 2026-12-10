@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 72** · 34 tiles of land · 3 houses · 6 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 73** · 34 tiles of land · 4 houses · 6 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 73** · 10 Dec · 🏠 **A fourth house by the harbour** — Dagny raises a fourth house on the sand beside the harbour, its windows facing the moored boat, and leaves the door open for whoever the next tide brings.
 - **Day 72** · 9 Dec · 🏝️ **Sand on the north side of the jetty** — A pale tongue of sand rises on the north side of the old jetty, and the gull takes it over as a lookout for the fishing boats coming home.
 - **Day 71** · 8 Dec · 🏝️ **Sand below the jetty boat** — Sand fills the gap between the harbour sandbar and the old jetty, so at low water Rune can walk dry-footed right up to the jetty boat's bow.
 - **Day 70** · 7 Dec · 🐑 **A goat beneath the lighthouse rocks** — A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.
