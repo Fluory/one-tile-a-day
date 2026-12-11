@@ -103,7 +103,8 @@
     {"id":"e30","day":61,"type":"library","x":31,"y":34,"variant":0},
     {"id":"e31","day":63,"type":"boat","x":33,"y":35,"variant":1},
     {"id":"e32","day":70,"type":"animal","x":29,"y":34,"variant":0,"role":"goat"},
-    {"id":"e33","day":73,"type":"house","x":34,"y":34,"variant":1}
+    {"id":"e33","day":73,"type":"house","x":34,"y":34,"variant":1},
+    {"id":"e34","day":74,"type":"inhabitant","x":34,"y":34,"variant":0,"name":"Oda","role":"librarian","home":"e33"}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -179,6 +180,7 @@
     {"day":70,"date":"2026-12-07","action":"animal","x":29,"y":34,"title":"A goat beneath the lighthouse rocks","lore":"A goat comes over on the harbour boat and settles at the foot of the new rocks west of the lighthouse, climbing them each dawn to watch the sea.","source":"claude","element":"e32"},
     {"day":71,"date":"2026-12-08","action":"land","x":35,"y":33,"title":"Sand below the jetty boat","lore":"Sand fills the gap between the harbour sandbar and the old jetty, so at low water Rune can walk dry-footed right up to the jetty boat's bow.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":72,"date":"2026-12-09","action":"land","x":34,"y":31,"title":"Sand on the north side of the jetty","lore":"A pale tongue of sand rises on the north side of the old jetty, and the gull takes it over as a lookout for the fishing boats coming home.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":73,"date":"2026-12-10","action":"house","x":34,"y":34,"title":"A fourth house by the harbour","lore":"Dagny raises a fourth house on the sand beside the harbour, its windows facing the moored boat, and leaves the door open for whoever the next tide brings.","source":"claude","element":"e33"}
+    {"day":73,"date":"2026-12-10","action":"house","x":34,"y":34,"title":"A fourth house by the harbour","lore":"Dagny raises a fourth house on the sand beside the harbour, its windows facing the moored boat, and leaves the door open for whoever the next tide brings.","source":"claude","element":"e33"},
+    {"day":74,"date":"2026-12-11","action":"inhabitant","x":34,"y":34,"title":"Oda comes to keep the books","lore":"Oda the librarian steps off the boat with a trunk of books, takes the empty house by the harbour, and by evening has catalogued Maren's first shelf.","source":"claude","element":"e34"}
   ]
 }
