@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 74** · 34 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 75** · 35 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 75** · 12 Dec · 🏝️ **The sandbar bends south** — The harbour sandbar bends south in a soft hook of new sand, and from Oda's window the morning light now falls on beach as well as water.
 - **Day 74** · 11 Dec · 🧑 **Oda comes to keep the books** — Oda the librarian steps off the boat with a trunk of books, takes the empty house by the harbour, and by evening has catalogued Maren's first shelf.
 - **Day 73** · 10 Dec · 🏠 **A fourth house by the harbour** — Dagny raises a fourth house on the sand beside the harbour, its windows facing the moored boat, and leaves the door open for whoever the next tide brings.
 - **Day 72** · 9 Dec · 🏝️ **Sand on the north side of the jetty** — A pale tongue of sand rises on the north side of the old jetty, and the gull takes it over as a lookout for the fishing boats coming home.
