@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 76** · 35 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 77** · 36 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 77** · 14 Dec · 🏝️ **Sand at Oda's doorstep** — Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.
 - **Day 76** · 13 Dec · 🪵 **A jetty on the north shore** — Rune drives new posts into the cold water straight out from the farmhouse door, and the island's north shore gets a jetty of its own.
 - **Day 75** · 12 Dec · 🏝️ **The sandbar bends south** — The harbour sandbar bends south in a soft hook of new sand, and from Oda's window the morning light now falls on beach as well as water.
 - **Day 74** · 11 Dec · 🧑 **Oda comes to keep the books** — Oda the librarian steps off the boat with a trunk of books, takes the empty house by the harbour, and by evening has catalogued Maren's first shelf.
