@@ -105,7 +105,8 @@
     {"id":"e32","day":70,"type":"animal","x":29,"y":34,"variant":0,"role":"goat"},
     {"id":"e33","day":73,"type":"house","x":34,"y":34,"variant":1},
     {"id":"e34","day":74,"type":"inhabitant","x":34,"y":34,"variant":0,"name":"Oda","role":"librarian","home":"e33"},
-    {"id":"e35","day":76,"type":"jetty","x":31,"y":29,"variant":1}
+    {"id":"e35","day":76,"type":"jetty","x":31,"y":29,"variant":1},
+    {"id":"e36","day":78,"type":"path","x":34,"y":33,"variant":0}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -185,6 +186,7 @@
     {"day":74,"date":"2026-12-11","action":"inhabitant","x":34,"y":34,"title":"Oda comes to keep the books","lore":"Oda the librarian steps off the boat with a trunk of books, takes the empty house by the harbour, and by evening has catalogued Maren's first shelf.","source":"claude","element":"e34"},
     {"day":75,"date":"2026-12-12","action":"land","x":35,"y":35,"title":"The sandbar bends south","lore":"The harbour sandbar bends south in a soft hook of new sand, and from Oda's window the morning light now falls on beach as well as water.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":76,"date":"2026-12-13","action":"jetty","x":31,"y":29,"title":"A jetty on the north shore","lore":"Rune drives new posts into the cold water straight out from the farmhouse door, and the island's north shore gets a jetty of its own.","source":"claude","element":"e35"},
-    {"day":77,"date":"2026-12-14","action":"land","x":34,"y":35,"title":"Sand at Oda's doorstep","lore":"Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":77,"date":"2026-12-14","action":"land","x":34,"y":35,"title":"Sand at Oda's doorstep","lore":"Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":78,"date":"2026-12-15","action":"path","x":34,"y":33,"title":"A path from Oda's door","lore":"Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.","source":"claude","element":"e36"}
   ]
 }
