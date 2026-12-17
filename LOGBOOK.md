@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 79** · 36 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 80** · 37 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 80** · 17 Dec · 🏝️ **The east point** — The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.
 - **Day 79** · 16 Dec · ⛵ **A boat for the north jetty** — A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.
 - **Day 78** · 15 Dec · 🛤️ **A path from Oda's door** — Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.
 - **Day 77** · 14 Dec · 🏝️ **Sand at Oda's doorstep** — Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.

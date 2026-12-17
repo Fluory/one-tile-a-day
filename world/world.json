@@ -39,7 +39,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*...~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*....~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -189,6 +189,7 @@
     {"day":76,"date":"2026-12-13","action":"jetty","x":31,"y":29,"title":"A jetty on the north shore","lore":"Rune drives new posts into the cold water straight out from the farmhouse door, and the island's north shore gets a jetty of its own.","source":"claude","element":"e35"},
     {"day":77,"date":"2026-12-14","action":"land","x":34,"y":35,"title":"Sand at Oda's doorstep","lore":"Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":78,"date":"2026-12-15","action":"path","x":34,"y":33,"title":"A path from Oda's door","lore":"Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.","source":"claude","element":"e36"},
-    {"day":79,"date":"2026-12-16","action":"boat","x":32,"y":29,"title":"A boat for the north jetty","lore":"A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.","source":"claude","element":"e37"}
+    {"day":79,"date":"2026-12-16","action":"boat","x":32,"y":29,"title":"A boat for the north jetty","lore":"A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.","source":"claude","element":"e37"},
+    {"day":80,"date":"2026-12-17","action":"land","x":36,"y":34,"title":"The east point","lore":"The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
