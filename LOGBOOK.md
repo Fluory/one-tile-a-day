@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 80** · 37 tiles of land · 4 houses · 7 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 81** · 37 tiles of land · 4 houses · 8 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 81** · 18 Dec · 🧑 **Bram brings the first bread** — Bram the baker moves into the harbour house beside Oda, and by the next morning loaves of Hanno's flour are cooling on every windowsill on the island.
 - **Day 80** · 17 Dec · 🏝️ **The east point** — The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.
 - **Day 79** · 16 Dec · ⛵ **A boat for the north jetty** — A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.
 - **Day 78** · 15 Dec · 🛤️ **A path from Oda's door** — Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.

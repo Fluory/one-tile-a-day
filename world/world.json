@@ -107,7 +107,8 @@
     {"id":"e34","day":74,"type":"inhabitant","x":34,"y":34,"variant":0,"name":"Oda","role":"librarian","home":"e33"},
     {"id":"e35","day":76,"type":"jetty","x":31,"y":29,"variant":1},
     {"id":"e36","day":78,"type":"path","x":34,"y":33,"variant":0},
-    {"id":"e37","day":79,"type":"boat","x":32,"y":29,"variant":2}
+    {"id":"e37","day":79,"type":"boat","x":32,"y":29,"variant":2},
+    {"id":"e38","day":81,"type":"inhabitant","x":34,"y":34,"variant":0,"name":"Bram","role":"baker","home":"e33"}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -190,6 +191,7 @@
     {"day":77,"date":"2026-12-14","action":"land","x":34,"y":35,"title":"Sand at Oda's doorstep","lore":"Sand fills the little cove below Oda's house, joining the sandbar hook to the shore, and the harbour boat now rests beside a beach instead of open water.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":78,"date":"2026-12-15","action":"path","x":34,"y":33,"title":"A path from Oda's door","lore":"Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.","source":"claude","element":"e36"},
     {"day":79,"date":"2026-12-16","action":"boat","x":32,"y":29,"title":"A boat for the north jetty","lore":"A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.","source":"claude","element":"e37"},
-    {"day":80,"date":"2026-12-17","action":"land","x":36,"y":34,"title":"The east point","lore":"The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":80,"date":"2026-12-17","action":"land","x":36,"y":34,"title":"The east point","lore":"The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":81,"date":"2026-12-18","action":"inhabitant","x":34,"y":34,"title":"Bram brings the first bread","lore":"Bram the baker moves into the harbour house beside Oda, and by the next morning loaves of Hanno's flour are cooling on every windowsill on the island.","source":"claude","element":"e38"}
   ]
 }
