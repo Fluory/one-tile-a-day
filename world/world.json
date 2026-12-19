@@ -40,7 +40,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*....~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -192,6 +192,7 @@
     {"day":78,"date":"2026-12-15","action":"path","x":34,"y":33,"title":"A path from Oda's door","lore":"Oda's daily walks up to the well wear a path through the sand just north of the harbour house, and the cat now uses it to reach the rowan.","source":"claude","element":"e36"},
     {"day":79,"date":"2026-12-16","action":"boat","x":32,"y":29,"title":"A boat for the north jetty","lore":"A small tarred boat is tied up on the east side of the new north jetty, and Rune takes it out at first light to try the colder northern water.","source":"claude","element":"e37"},
     {"day":80,"date":"2026-12-17","action":"land","x":36,"y":34,"title":"The east point","lore":"The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":81,"date":"2026-12-18","action":"inhabitant","x":34,"y":34,"title":"Bram brings the first bread","lore":"Bram the baker moves into the harbour house beside Oda, and by the next morning loaves of Hanno's flour are cooling on every windowsill on the island.","source":"claude","element":"e38"}
+    {"day":81,"date":"2026-12-18","action":"inhabitant","x":34,"y":34,"title":"Bram brings the first bread","lore":"Bram the baker moves into the harbour house beside Oda, and by the next morning loaves of Hanno's flour are cooling on every windowsill on the island.","source":"claude","element":"e38"},
+    {"day":82,"date":"2026-12-19","action":"land","x":36,"y":35,"title":"The south-east corner fills in","lore":"Sand settles in the corner below the east point, joining it to the sandbar hook, and Bram walks the new shore at dawn with a warm loaf for Rune.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
