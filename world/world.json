@@ -38,7 +38,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*....~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -195,6 +195,7 @@
     {"day":80,"date":"2026-12-17","action":"land","x":36,"y":34,"title":"The east point","lore":"The harbour sandbar pushes one stride further east into the winter sea, and the island gains a pale point where the sun first touches it each morning.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":81,"date":"2026-12-18","action":"inhabitant","x":34,"y":34,"title":"Bram brings the first bread","lore":"Bram the baker moves into the harbour house beside Oda, and by the next morning loaves of Hanno's flour are cooling on every windowsill on the island.","source":"claude","element":"e38"},
     {"day":82,"date":"2026-12-19","action":"land","x":36,"y":35,"title":"The south-east corner fills in","lore":"Sand settles in the corner below the east point, joining it to the sandbar hook, and Bram walks the new shore at dawn with a warm loaf for Rune.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":83,"date":"2026-12-20","action":"jetty","x":28,"y":32,"title":"A jetty facing the sunset","lore":"A third jetty reaches out from the west shore below the windmill, and now the island has a landing to the north, the east and the setting sun.","source":"claude","element":"e39"}
+    {"day":83,"date":"2026-12-20","action":"jetty","x":28,"y":32,"title":"A jetty facing the sunset","lore":"A third jetty reaches out from the west shore below the windmill, and now the island has a landing to the north, the east and the setting sun.","source":"claude","element":"e39"},
+    {"day":84,"date":"2026-12-21","action":"land","x":36,"y":33,"title":"Sand on the longest night","lore":"On the longest night of the year the tide leaves new sand north of the east point, and Tove keeps the lamp burning until the late sun finds it.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
