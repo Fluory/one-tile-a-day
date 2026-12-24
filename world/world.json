@@ -41,7 +41,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*....~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -199,6 +199,7 @@
     {"day":83,"date":"2026-12-20","action":"jetty","x":28,"y":32,"title":"A jetty facing the sunset","lore":"A third jetty reaches out from the west shore below the windmill, and now the island has a landing to the north, the east and the setting sun.","source":"claude","element":"e39"},
     {"day":84,"date":"2026-12-21","action":"land","x":36,"y":33,"title":"Sand on the longest night","lore":"On the longest night of the year the tide leaves new sand north of the east point, and Tove keeps the lamp burning until the late sun finds it.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":85,"date":"2026-12-22","action":"land","x":34,"y":30,"title":"Sand east of the well","lore":"The north-east shore creeps out to sit beside the old well, and on clear mornings the bucket's splash now carries over sand instead of water.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":86,"date":"2026-12-23","action":"boat","x":28,"y":33,"title":"A boat at the west jetty","lore":"A small blue boat is tied up on the south side of the west jetty, and on still evenings it rocks in the last light below the windmill.","source":"claude","element":"e40"}
+    {"day":86,"date":"2026-12-23","action":"boat","x":28,"y":33,"title":"A boat at the west jetty","lore":"A small blue boat is tied up on the south side of the west jetty, and on still evenings it rocks in the last light below the windmill.","source":"claude","element":"e40"},
+    {"day":87,"date":"2026-12-24","action":"land","x":35,"y":36,"title":"A quiet sand below the hook","lore":"On a still, frosty evening a strip of sand surfaces below the sandbar hook, and the islanders gather on the new shore to watch the lighthouse beam pass over it.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
