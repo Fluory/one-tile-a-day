@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 86** · 40 tiles of land · 4 houses · 8 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 87** · 41 tiles of land · 4 houses · 8 inhabitants · 4 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 87** · 24 Dec · 🏝️ **A quiet sand below the hook** — On a still, frosty evening a strip of sand surfaces below the sandbar hook, and the islanders gather on the new shore to watch the lighthouse beam pass over it.
 - **Day 86** · 23 Dec · ⛵ **A boat at the west jetty** — A small blue boat is tied up on the south side of the west jetty, and on still evenings it rocks in the last light below the windmill.
 - **Day 85** · 22 Dec · 🏝️ **Sand east of the well** — The north-east shore creeps out to sit beside the old well, and on clear mornings the bucket's splash now carries over sand instead of water.
 - **Day 84** · 21 Dec · 🏝️ **Sand on the longest night** — On the longest night of the year the tide leaves new sand north of the east point, and Tove keeps the lamp burning until the late sun finds it.
