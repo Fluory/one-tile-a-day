@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 87** · 41 tiles of land · 4 houses · 8 inhabitants · 4 animals · founded 28 Sep 2026
+**Day 88** · 41 tiles of land · 4 houses · 8 inhabitants · 5 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 88** · 25 Dec · 🐑 **A dog at the harbour house** — A shaggy dog jumps ashore from the harbour boat and settles on the sand outside Oda and Bram's door, where the burnt crusts from the oven always end up.
 - **Day 87** · 24 Dec · 🏝️ **A quiet sand below the hook** — On a still, frosty evening a strip of sand surfaces below the sandbar hook, and the islanders gather on the new shore to watch the lighthouse beam pass over it.
 - **Day 86** · 23 Dec · ⛵ **A boat at the west jetty** — A small blue boat is tied up on the south side of the west jetty, and on still evenings it rocks in the last light below the windmill.
 - **Day 85** · 22 Dec · 🏝️ **Sand east of the well** — The north-east shore creeps out to sit beside the old well, and on clear mornings the bucket's splash now carries over sand instead of water.
