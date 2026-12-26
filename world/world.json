@@ -41,7 +41,7 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^,,,...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,*....~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~...~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -202,6 +202,7 @@
     {"day":85,"date":"2026-12-22","action":"land","x":34,"y":30,"title":"Sand east of the well","lore":"The north-east shore creeps out to sit beside the old well, and on clear mornings the bucket's splash now carries over sand instead of water.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":86,"date":"2026-12-23","action":"boat","x":28,"y":33,"title":"A boat at the west jetty","lore":"A small blue boat is tied up on the south side of the west jetty, and on still evenings it rocks in the last light below the windmill.","source":"claude","element":"e40"},
     {"day":87,"date":"2026-12-24","action":"land","x":35,"y":36,"title":"A quiet sand below the hook","lore":"On a still, frosty evening a strip of sand surfaces below the sandbar hook, and the islanders gather on the new shore to watch the lighthouse beam pass over it.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":88,"date":"2026-12-25","action":"animal","x":34,"y":35,"title":"A dog at the harbour house","lore":"A shaggy dog jumps ashore from the harbour boat and settles on the sand outside Oda and Bram's door, where the burnt crusts from the oven always end up.","source":"claude","element":"e41"}
+    {"day":88,"date":"2026-12-25","action":"animal","x":34,"y":35,"title":"A dog at the harbour house","lore":"A shaggy dog jumps ashore from the harbour boat and settles on the sand outside Oda and Bram's door, where the burnt crusts from the oven always end up.","source":"claude","element":"e41"},
+    {"day":89,"date":"2026-12-26","action":"land","x":36,"y":36,"title":"The southern beach widens east","lore":"The new southern sand spreads one stride east beneath the east point, and the dog from the harbour house runs its whole length twice before breakfast.","source":"claude","terrain":{"from":"water","to":"sand"}}
   ]
 }
