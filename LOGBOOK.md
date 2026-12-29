@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 90** · 43 tiles of land · 4 houses · 8 inhabitants · 5 animals · founded 28 Sep 2026
+**Day 92** · 43 tiles of land · 4 houses · 8 inhabitants · 5 animals · founded 28 Sep 2026
 
 ## December 2026
 
+- **Day 92** · 29 Dec · 🪣 **A second well by the harbour** — Tired of carrying water across the island for the oven, Bram digs a second well in the new south-east sand, and sweet water rises on the third day of digging.
 - **Day 90** · 27 Dec · 🏝️ **Sand below the harbour house** — On the island's ninetieth day the tide lays sand below the harbour house, and the dog digs its first hole there while Oda reads on the step.
 - **Day 89** · 26 Dec · 🏝️ **The southern beach widens east** — The new southern sand spreads one stride east beneath the east point, and the dog from the harbour house runs its whole length twice before breakfast.
 - **Day 88** · 25 Dec · 🐑 **A dog at the harbour house** — A shaggy dog jumps ashore from the harbour boat and settles on the sand outside Oda and Bram's door, where the burnt crusts from the oven always end up.

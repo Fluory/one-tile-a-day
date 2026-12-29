@@ -111,7 +111,8 @@
     {"id":"e38","day":81,"type":"inhabitant","x":34,"y":34,"variant":0,"name":"Bram","role":"baker","home":"e33"},
     {"id":"e39","day":83,"type":"jetty","x":28,"y":32,"variant":0},
     {"id":"e40","day":86,"type":"boat","x":28,"y":33,"variant":1},
-    {"id":"e41","day":88,"type":"animal","x":34,"y":35,"variant":0,"role":"dog"}
+    {"id":"e41","day":88,"type":"animal","x":34,"y":35,"variant":0,"role":"dog"},
+    {"id":"e42","day":92,"type":"well","x":35,"y":36,"variant":0}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -204,6 +205,7 @@
     {"day":87,"date":"2026-12-24","action":"land","x":35,"y":36,"title":"A quiet sand below the hook","lore":"On a still, frosty evening a strip of sand surfaces below the sandbar hook, and the islanders gather on the new shore to watch the lighthouse beam pass over it.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":88,"date":"2026-12-25","action":"animal","x":34,"y":35,"title":"A dog at the harbour house","lore":"A shaggy dog jumps ashore from the harbour boat and settles on the sand outside Oda and Bram's door, where the burnt crusts from the oven always end up.","source":"claude","element":"e41"},
     {"day":89,"date":"2026-12-26","action":"land","x":36,"y":36,"title":"The southern beach widens east","lore":"The new southern sand spreads one stride east beneath the east point, and the dog from the harbour house runs its whole length twice before breakfast.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":90,"date":"2026-12-27","action":"land","x":34,"y":36,"title":"Sand below the harbour house","lore":"On the island's ninetieth day the tide lays sand below the harbour house, and the dog digs its first hole there while Oda reads on the step.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":90,"date":"2026-12-27","action":"land","x":34,"y":36,"title":"Sand below the harbour house","lore":"On the island's ninetieth day the tide lays sand below the harbour house, and the dog digs its first hole there while Oda reads on the step.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":92,"date":"2026-12-29","action":"well","x":35,"y":36,"title":"A second well by the harbour","lore":"Tired of carrying water across the island for the oven, Bram digs a second well in the new south-east sand, and sweet water rises on the third day of digging.","source":"claude","element":"e42"}
   ]
 }
