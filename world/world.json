@@ -112,7 +112,8 @@
     {"id":"e39","day":83,"type":"jetty","x":28,"y":32,"variant":0},
     {"id":"e40","day":86,"type":"boat","x":28,"y":33,"variant":1},
     {"id":"e41","day":88,"type":"animal","x":34,"y":35,"variant":0,"role":"dog"},
-    {"id":"e42","day":92,"type":"well","x":35,"y":36,"variant":0}
+    {"id":"e42","day":92,"type":"well","x":35,"y":36,"variant":0},
+    {"id":"e43","day":95,"type":"path","x":29,"y":32,"variant":0}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","x":31,"y":32,"title":"A sandbank in the open sea","lore":"Nothing but water – and in the middle of it, a small sandbank. Tomorrow, the island begins.","source":"genesis"},
@@ -208,6 +209,7 @@
     {"day":90,"date":"2026-12-27","action":"land","x":34,"y":36,"title":"Sand below the harbour house","lore":"On the island's ninetieth day the tide lays sand below the harbour house, and the dog digs its first hole there while Oda reads on the step.","source":"claude","terrain":{"from":"water","to":"sand"}},
     {"day":92,"date":"2026-12-29","action":"well","x":35,"y":36,"title":"A second well by the harbour","lore":"Tired of carrying water across the island for the oven, Bram digs a second well in the new south-east sand, and sweet water rises on the third day of digging.","source":"claude","element":"e42"},
     {"day":93,"date":"2026-12-30","action":"land","x":37,"y":35,"title":"Sand beyond the new well","lore":"In the last days of the year the south-east shore reaches one more stride out past Bram's new well, and the gull claims the fresh sand before anyone else.","source":"claude","terrain":{"from":"water","to":"sand"}},
-    {"day":94,"date":"2026-12-31","action":"land","x":37,"y":34,"title":"The last sand of the year","lore":"On the final evening of the year the east point grows one more stride, and the islanders light lanterns along its new edge to see the old year out.","source":"claude","terrain":{"from":"water","to":"sand"}}
+    {"day":94,"date":"2026-12-31","action":"land","x":37,"y":34,"title":"The last sand of the year","lore":"On the final evening of the year the east point grows one more stride, and the islanders light lanterns along its new edge to see the old year out.","source":"claude","terrain":{"from":"water","to":"sand"}},
+    {"day":95,"date":"2027-01-01","action":"path","x":29,"y":32,"title":"A path up from the west jetty","lore":"On the first morning of the new year a short path is trodden from the west jetty onto the island, between the fields and the lighthouse rocks.","source":"claude","element":"e43"}
   ]
 }
