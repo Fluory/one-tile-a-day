@@ -4,10 +4,11 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it. Days marked *auto* were decided by the rule-based director instead of Claude.
 
-**Day 95** · 45 tiles of land · 4 houses · 8 inhabitants · 5 animals · founded 28 Sep 2026
+**Day 96** · 46 tiles of land · 4 houses · 8 inhabitants · 5 animals · founded 28 Sep 2026
 
 ## January 2027
 
+- **Day 96** · 2 Jan · 🏝️ **The east point broadens north** — A grey January tide widens the east point northward, and from the new sand Rune can see both the jetty boat and the harbour boat at once.
 - **Day 95** · 1 Jan · 🛤️ **A path up from the west jetty** — On the first morning of the new year a short path is trodden from the west jetty onto the island, between the fields and the lighthouse rocks.
 
 ## December 2026
